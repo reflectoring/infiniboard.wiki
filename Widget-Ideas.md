@@ -1,4 +1,34 @@
 This page lists some ideas for widget ideas.
 
 ### Subversion Widget
-Displays statistics and information about a subversion repository (# of commits, current branches, # of committers, # commits per committer, latest commit, earliest commit, largest commit)
+Displays statistics and information about a subversion repository
+* # of commits
+* current branches
+* # of committers
+* # commits per committer
+* latest commit
+* earliest commit
+* largest commit
+
+### Build Status
+* Jenkins Support
+* status of last build per job
+* status of last builds per view
+
+### Plattform Status
+* Grouping of Services
+* Service up/down
+* Version of Service running
+
+### JIRA Filters
+* # of open tickets for filter
+* # of days till release
+
+### Project Links
+* collection of important project links, like confluence, jenkins, sonar, ...
+
+### Member Availability
+* planed holliday
+
+### Team calendar
+* SharePoint integration
