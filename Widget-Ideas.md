@@ -15,6 +15,10 @@ Displays statistics and information about a subversion repository
 * status of last build per job
 * status of last builds per view
 
+### Sonar Status
+* # of Issues
+* # of Issues assigned to user
+
 ### Plattform Status
 * Grouping of Services
 * Service up/down
