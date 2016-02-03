@@ -36,3 +36,8 @@ Displays statistics and information about a subversion repository
 
 ### Team calendar
 * SharePoint integration
+
+### Build Fail Blamer
+* # of times a build was broken per person
+* list of broken builds that are not yet blamed to anyone
+* function to blame a person for a broken build
