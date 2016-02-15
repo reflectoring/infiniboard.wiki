@@ -34,8 +34,9 @@ Displays statistics and information about a subversion repository
 ### Member Availability
 * planed holliday
 
-### Team calendar
-* SharePoint integration
+### Calendar
+* # Days until Date (e.g. Release Deadlines)
+* SharePoint Team calendar integration
 
 ### Build Fail Blamer
 * # of times a build was broken per person
