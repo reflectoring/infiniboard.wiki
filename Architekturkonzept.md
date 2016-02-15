@@ -1,1 +1,0 @@
-![](https://github.com/reflectoring/infiniboard/blob/master/SonstigeSourcen/Architekturkonzept/Grobes_Architekturkonzept.PNG)
