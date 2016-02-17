@@ -19,6 +19,9 @@ Displays statistics and information about a subversion repository
 * # of Issues
 * # of Issues assigned to user
 
+### FlyWay Status
+* Last run scripts on DBs
+
 ### Plattform Status
 * Grouping of Services
 * Service up/down
