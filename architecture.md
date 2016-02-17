@@ -1,3 +1,3 @@
-![](https://github.com/reflectoring/infiniboard/blob/master/OtherSources/ArchitectureConcept/ArchitectureConcept.png)
+![](https://github.com/reflectoring/infiniboard/blob/master/doc/architecture/architecture.png)
 
-(To edit the picture, use the Umlet-File [ArchitectureUmletFile](https://github.com/reflectoring/infiniboard/blob/master/OtherSources/ArchitectureConcept/ArchitectureConcept_Umlet.uxf))
+(To edit the picture, use the Umlet-File [ArchitectureUmletFile](https://github.com/reflectoring/infiniboard/blob/master/doc/architecture/architecture.uxf))
