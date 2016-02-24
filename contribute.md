@@ -1,5 +1,3 @@
-# contribute
-
 ## pull requests
 To contribute to this project please follow the GitHub documentation on [using pull requests](https://help.github.com/articles/using-pull-requests/).
 
