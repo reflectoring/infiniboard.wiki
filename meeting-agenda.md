@@ -5,6 +5,10 @@
 # decision
 * we stick to MIT, as it provides attribution back to the core team.
 
-## 2016-04-27
+## 2016-04-26
 * use newlines at EOF
+* use primitives as often as possible
+
+# decision
+* always use newlines at EOF
 * use primitives as often as possible
