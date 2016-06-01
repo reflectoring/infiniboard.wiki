@@ -5,7 +5,7 @@
     <id>UMLClass</id>
     <coordinates>
       <x>600</x>
-      <y>160</y>
+      <y>190</y>
       <w>210</w>
       <h>90</h>
     </coordinates>
@@ -62,13 +62,14 @@ statusCode:int</panel_attributes>
     <id>Relation</id>
     <coordinates>
       <x>690</x>
-      <y>240</y>
+      <y>270</y>
       <w>30</w>
-      <h>170</h>
+      <h>140</h>
     </coordinates>
     <panel_attributes>lt=&lt;&lt;&lt;&lt;&lt;-
-m1=1</panel_attributes>
-    <additional_attributes>10.0;150.0;10.0;10.0</additional_attributes>
+m1=1
+m2=1</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;120.0</additional_attributes>
   </element>
   <element>
     <id>Relation</id>
