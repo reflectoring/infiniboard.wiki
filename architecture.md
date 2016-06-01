@@ -1,6 +1,4 @@
-![](https://github.com/reflectoring/infiniboard/blob/master/doc/architecture/architecture.png)
+The diagram above shows an example of the dataflow we want to achieve. 
+![](diagrams/InfiniboardExampleDataflow.png)
 
-TEST
-![](InfiniboardExampleDataflow.png)
-
-(To edit the picture, use the Umlet-File [ArchitectureUmletFile](https://github.com/reflectoring/infiniboard/blob/master/doc/architecture/architecture.uxf))
+(To edit the picture, use http://www.umletino.com/ [ArchitectureUmletFile](diagrams/InfiniboardExampleDataflow.xml))
