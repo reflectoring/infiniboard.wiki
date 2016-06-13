@@ -1,5 +1,6 @@
 # next meeting agenda
-* explain how to manage multiple PRs with branches 
+* explain how to manage multiple PRs with branches
+* discuss global exception handling
 
 # decisions
 ### 2016-04-05
