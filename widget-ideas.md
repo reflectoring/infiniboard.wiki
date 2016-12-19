@@ -34,15 +34,18 @@ Displays statistics and information about a subversion repository
 ### Project Links
 * collection of important project links, like confluence, jenkins, sonar, ...
 
-### Member Availability
-* planed holliday
-
 ### Calendar
 * calendar integration (SharePoint, Exchange, Google)
  * next due date(s)
  * # Days until Date (e.g. Release Deadlines)
+ * planed holliday
 
 ### Build Fail Blamer
 * # of times a build was broken per person
 * list of broken builds that are not yet blamed to anyone
 * function to blame a person for a broken build
+
+### Monitoring integration
+* integration into common monitoring tools like icinga
+  * single check
+  * all checks per host
