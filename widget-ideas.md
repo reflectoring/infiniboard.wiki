@@ -1,5 +1,10 @@
 This page lists some ideas for widget ideas.
 
+### ToDo Widget
+Displays a list of Todos for a specific User
+* todo with a simple Text can be added
+* 
+
 ### Subversion Widget
 Displays statistics and information about a subversion repository
 * # of commits
